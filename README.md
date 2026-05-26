@@ -59,5 +59,5 @@ CRD 버전 혼동·아키텍처 이해 부족·Silent Failure 트러블슈팅 �
 
 ### 학력/교육
 - 한양 사이버 대학교 — 컴퓨터공학과 / 1학년 재학중
-- UPSTAGE AI Agent Service deploy - SESAC (Seoul Software ACademy) / 2026년 5월 수료 예정
+- UPSTAGE AI Agent Service deploy - SESAC (Seoul Software ACademy)
 - KGA 게임 기획 아카데미 / 2021년 12월 ~ 2022 6월
