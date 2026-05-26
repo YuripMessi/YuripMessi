@@ -10,55 +10,45 @@
 #### [Pommit]
 
 - 2026.01 ~ 현재
-- GitHub commit 기반 개발자 포트폴리오 생성 AI 에이전트
 
-**Tech Stack**
-- AI/Agent: Python, LangGraph, LangChain
-- Backend: FastAPI, Supabase
-- Monitoring: LangSmith
-- Dev: GitPython
+GitHub commit과 활동 이력을 기반으로 개발자 포트폴리오를 생성하는 AI 에이전트 시스템입니다. 회사의 요구 역량과 사용자의 실제 역량을 각각 분석한 뒤, 둘 사이의 연결점을 포트폴리오 형태로 재구성합니다.
 
-**Description**
+LangGraph · Portfolio Generation · Skill Extraction · Workflow Design
 
-커밋 히스토리를 분석해 개발자의 숨겨진 역량을 발굴하는 multi-agent 시스템
-
-- Company Analysis Pipeline: repo_agent, tech_blog_agent, job_description_agent로 채용공고·기술 블로그 분석
-- User Analysis Pipeline: raw_agent, outline_agent, commit_agent, episode_agent로 커밋 기반 역량 추출
-- LangGraph 기반 병렬/순차 오케스트레이션, agent I/O 계약 설계
-
-**담당 제작 기능**
-- 채용공고 웹 스크래핑 (job_description_agent): URL·텍스트 2가지 입력 방식, 최대 8,000자 처리, 채용요건 5개 카테고리 구조화 추출, 3종 아티팩트(requirements.yaml, summary.md, requirements.txt) 생성
-- 회사 기술 블로그 파싱 및 요구 역량 분석 (tech_blog_agent): URL·HTML·텍스트 3가지 입력 방식, 입력 타입별 신뢰도 차등 적용 (URL 0.85 / HTML 0.75 / text 0.65), 역량 name·category·confidence 3개 필드로 구조화 추출
-- JD Agent 입력 정규화·노이즈 억제·구조화 추출 파이프라인 설계 (heuristic fallback 포함)
-- Portfolio Agent: 요구사항-근거 similarity search → 리프레이즈 → 10개 Judge 페르소나 평가 → retry 루프 구조 설계
+Company Analysis Pipeline: repo, tech blog, JD 기반 요구 역량 분석
+User Analysis Pipeline: raw, outline, commit, episode 기반 역량 추출
+Agent I/O 계약 설계와 병렬/순차 오케스트레이션 구조 정의
+채용공고 스크래핑, 기술 블로그 파싱, 구조화 산출물 생성 기능 구현
 
 ---
 
 #### [upstage_workflow_pjt]
 
 - 2026.02
-- 보험금 지급거절 통지서를 받은 사용자가 재심의를 준비할 수 있도록 돕는 AI 워크플로우
 
-**Tech Stack**
-- AI/Agent: Python, LangGraph, LangChain
-- Document AI: Upstage UIE
-- VectorDB: ChromaDB
-- Data: Pydantic
+보험금 지급거절 통지서를 받은 사용자가 재심의를 준비할 수 있도록 돕는 AI 워크플로우입니다. 온보딩, 증거 수집, 데이터 분석의 세 단계로 나누어 복잡한 판단 흐름을 사용자 친화적으로 재구성했습니다.
 
-**Description**
+RAG · Re-ranking · HyDE · Evidence Pack
 
-3단계 파이프라인(온보딩 → 증거 수집 → 데이터 분석) 기반 보험 분쟁 분석 시스템
+약관 조항 RAG 검색과 판례·분쟁 사례 기반 유사 근거 탐색
+top-10 검색 후 재랭킹을 적용한 근거 비교 구조 구현
+HyDE 기반 4가지 쿼리 변형 모드 설계
+성공 확률 LOW/MEDIUM/HIGH 분류와 증거 팩 생성 흐름 구성
 
-- Onboarding Agent: 지급거절 통지서 파싱, 이슈 플래닝, 약관 조항 RAG 검색
-- Data Analysis Agent: 판례/분쟁사례 비교 스코어링, 성공 확률 계산 (LOW/MEDIUM/HIGH), 증거 팩 생성
-- LangGraph MemorySaver 기반 인터럽트/재개 패턴 구현
+---
 
-**담당 제작 기능**
-- 판례/분쟁사례 기반 유사 근거 탐색: top-10 검색 후 base score 70% + lexical overlap 30% 가중 재랭킹
-- HyDE 쿼리 확장: plain·hyde·reverse_hyde·hybrid_hyde 4가지 쿼리 변형 모드 구현 및 16개 시나리오 비교 실험 (hybrid_hyde 66.6점 최고 성능)
-- 보험 약관 조항·금융 분쟁 판례·유사 조정 사례 3종 VectorDB 구축 (청크 300 tokens / overlap 60 tokens)
-- 8개 스코어링 룰 기반 성공 확률 0–100점 산출 (LOW/MEDIUM/HIGH 3단계)
-- schema_completeness·provenance_coverage·band_validity 3종 자동 평가 지표 설계
+#### [Envoy AI Gateway]
+
+-2026.01~2026.02
+
+여러 서비스의 LLM 호출을 단일 Gateway로 통합하고, Redis 기반 단기 대화 메모리를 도입한 인프라 프로젝트입니다. v0.5 버전업과 함께 ExtProc·Body Mutation을 통해, 앱 코드 변경 없이 인프라 수준에서 대화 연속성을 확보했습니다.
+
+Envoy AI Gateway · Redis · Kubernetes · ExtProc · Body Mutation
+
+Redis 기반 세션 메모리로 단기 컨텍스트 연속성 구현
+ExtProc 기반 Body Mutation으로 LLM 요청에 히스토리 실시간 주입
+Fail-Open / Strict Timeout / Circuit Breaker 운영 안정성 전략 도입
+CRD 버전 혼동·아키텍처 이해 부족·Silent Failure 트러블슈팅 경험
 
 
 
