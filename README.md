@@ -3,7 +3,7 @@
 저는 커뮤니케이션 중심으로 실용적인 AI 에이전트 시스템을 설계하고 구축합니다.
 
 - 연락처: qkrqud94@gmail.com
-- 포트폴리오: https://yurip94.github.io/index.html
+- 포트폴리오: https://gulzzaang.github.io/index.html
 
 ### 프로젝트
 
