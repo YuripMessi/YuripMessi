@@ -16,12 +16,13 @@
 
 _2026년 8월 - 현재_
 
-[S3 직접 업로드 전환](https://gulzzaang.github.io/diiver-s3-direct-upload.html) · [견적 자동 임시저장](https://gulzzaang.github.io/diiver-quotation-draft.html) · [기업 인증 자동 승인](https://gulzzaang.github.io/diiver-company-auth.html) · [파트너 문의 메일 AI 초안](https://gulzzaang.github.io/diiver-partner-inquiry.html) · [그 밖의 작업](https://gulzzaang.github.io/)
+[제품별 참고 메모](https://gulzzaang.github.io/diiver-product-memo.html) · [S3 직접 업로드 전환](https://gulzzaang.github.io/diiver-s3-direct-upload.html) · [견적 자동 임시저장](https://gulzzaang.github.io/diiver-quotation-draft.html) · [기업 인증 자동 승인](https://gulzzaang.github.io/diiver-company-auth.html) · [파트너 문의 메일 AI 초안](https://gulzzaang.github.io/diiver-partner-inquiry.html) · [그 밖의 작업](https://gulzzaang.github.io/)
 
 _주식회사 다이버 · 개발_
 
 굿즈 주문제작 B2B 커머스에서 운영 인력이 쓰는 관리 기능과 서버, 고객 몰 화면을 개발해 실서비스에 반영하고 있습니다. 기획자가 따로 없는 개발팀이라 쓰는 사람에게 용도를 확인하고 범위와 동작을 정하는 기획부터 서버·화면 개발, 운영 반영, 사용 가이드까지 맡아 진행합니다. 개발자 손을 거치던 반복 업무를 운영팀이 직접 처리하는 기능으로 바꾸는 일을 주로 맡고 있습니다.
 
+- **제품별 참고 메모** — 품목별로 지킬 사항을 적어 두면 발주 요청서에 함께 보이는 기능을 요청 접수부터 기획·서버·화면·사용 가이드까지 단독 진행(관리 API **7개**), 운영 화면을 살펴 메모 쓰는 자리를 정하고 1차 반영 뒤 공급사별 메모를 더함, 요청 1주 안에 운영 배포, 후속 요청(공급가 메모 노출)도 같은 주 안에 반영
 - **S3 직접 업로드 전환** — 테크 담당으로 방식을 정하기 전에 브라우저 직접 업로드 실험으로 가정을 확인하고, 첨부 파일을 화면이 S3에 바로 올리고 저장 때는 key만 보내는 방식으로 전환, 업로드 창구 **129개**를 조사해 바꿀 **71개**와 범위 밖을 나눔, 화면만 되돌려도 저장되는 되돌림 설계, 2026.10 운영 배포, 운영 뒤 일부 기관망에서 업로드가 끊기던 문제는 몰 업로드 주소를 사이트 주소로 바꿔 주게 고쳐 2026.11 반영
 - **견적 자동 임시저장** — 관리자 웹 견적서 작성 중 내용을 고치고 2초 뒤 브라우저에 자동 저장하고 다시 들어오면 불러오는 기능을 관리자 웹과 백엔드 **2곳** 모두 직접 구현, 구현 전에 정할 것을 정리해 올리고(5 → 2개), 첨부는 고르는 즉시 S3에 올려 초안에는 key만 저장, 직접 써 보다 찾은 빈틈을 배포 전에 수정, 2026.10 운영 배포
 - **기업 인증 자동 승인** — 사람이 하나씩 열던 기업 인증 신청을 AI 서류 읽기 · 규칙 판정 · 국세청 확인으로 판정해 「승인 가능」은 시스템이 바로 승인하도록 판정 순서 · 켜는 단계를 설계하고 서버 · 관리자 웹을 구현, 사람이 처리한 실제 신청 **101건**을 다시 판정해 「승인 가능」 **52건 모두 사람도 승인**을 확인하고 4주 관찰을 대신, 2026.11 운영 배포
