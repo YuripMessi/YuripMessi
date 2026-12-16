@@ -14,7 +14,7 @@
 
 ### 다이버 DiiVER (풀스택 개발 인턴)
 
-_2026년 8월 - 현재_
+_2026년 8월 - 2026년 12월_
 
 [제품별 참고 메모](https://gulzzaang.github.io/diiver-product-memo.html) · [S3 직접 업로드 전환](https://gulzzaang.github.io/diiver-s3-direct-upload.html) · [견적 자동 임시저장](https://gulzzaang.github.io/diiver-quotation-draft.html) · [기업 인증 자동 승인](https://gulzzaang.github.io/diiver-company-auth.html) · [파트너 문의 메일 AI 초안](https://gulzzaang.github.io/diiver-partner-inquiry.html) · [그 밖의 작업](https://gulzzaang.github.io/)
 
