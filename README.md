@@ -6,7 +6,7 @@
 - 포트폴리오: https://gulzzaang.github.io/
 - LinkedIn: http://www.linkedin.com/in/yuribee94
 
-음향·대관 매니저, 게임 기획, 외주 협업 현장에서 고객 응대 흐름, 데이터 단절, 인력 운영, 커뮤니케이션 병목 문제를 직접 다뤘습니다. AI 엔지니어로 전환한 뒤에도 문제를 보는 방식은 같습니다. 정보가 어떻게 흐르고 어디서 판단이 갈리는지, 다음에도 다시 쓸 수 있는 결과가 남는지를 먼저 봅니다. 이 방식으로 부트캠프 6개월 동안 AI 시스템 4개를 만들고 검증했습니다. 2026년 8월부터는 기획자가 따로 없는 다이버 개발팀에서 풀스택 개발 인턴으로 요청 정리 · 기획부터 개발까지 맡아 운영 인력의 반복 업무를 실서비스 기능으로 바꾸고 있습니다.
+음향·대관 매니저, 게임 기획, 외주 협업 현장에서 고객 응대 흐름, 데이터 단절, 인력 운영, 커뮤니케이션 병목 문제를 직접 다뤘습니다. AI 엔지니어로 전환한 뒤에도 문제를 보는 방식은 같습니다. 정보가 어떻게 흐르고 어디서 판단이 갈리는지, 다음에도 다시 쓸 수 있는 결과가 남는지를 먼저 봅니다. 이 방식으로 부트캠프 6개월 동안 AI 시스템 4개를 만들고 검증했습니다. 2026년 8월부터 12월까지는 기획자가 따로 없는 다이버 개발팀에서 풀스택 개발 인턴으로 요청 정리 · 기획부터 개발까지 맡아 운영 인력의 반복 업무를 실서비스 기능으로 바꿨습니다.
 
 **핵심 역량** — 실서비스 서버 개발·운영 배포(Kotlin · Spring WebFlux) · LLM 파이프라인 평가·검증 체계 설계 · 데이터 수집·정제 파이프라인 구축 · LangGraph 멀티에이전트 오케스트레이션
 
@@ -16,11 +16,11 @@
 
 _2026년 8월 - 2026년 12월_
 
-[제품별 참고 메모](https://gulzzaang.github.io/diiver-product-memo.html) · [S3 직접 업로드 전환](https://gulzzaang.github.io/diiver-s3-direct-upload.html) · [견적 자동 임시저장](https://gulzzaang.github.io/diiver-quotation-draft.html) · [기업 인증 자동 승인](https://gulzzaang.github.io/diiver-company-auth.html) · [파트너 문의 메일 AI 초안](https://gulzzaang.github.io/diiver-partner-inquiry.html) · [그 밖의 작업](https://gulzzaang.github.io/)
+[제품별 참고 메모](https://gulzzaang.github.io/diiver-product-memo.html) · [S3 직접 업로드 전환](https://gulzzaang.github.io/diiver-s3-direct-upload.html) · [견적 자동 임시저장](https://gulzzaang.github.io/diiver-quotation-draft.html) · [기업 인증 자동 승인](https://gulzzaang.github.io/diiver-company-auth.html) · [파트너 문의 메일 AI 초안](https://gulzzaang.github.io/diiver-partner-inquiry.html) · [사내 알림 다시 설계](https://gulzzaang.github.io/diiver-admin-notice.html) · [AI 견적 추천](https://gulzzaang.github.io/diiver-ai-quote.html) · [그 밖의 작업](https://gulzzaang.github.io/)
 
 _주식회사 다이버 · 개발_
 
-굿즈 주문제작 B2B 커머스에서 운영 인력이 쓰는 관리 기능과 서버, 고객 몰 화면을 개발해 실서비스에 반영하고 있습니다. 기획자가 따로 없는 개발팀이라 쓰는 사람에게 용도를 확인하고 범위와 동작을 정하는 기획부터 서버·화면 개발, 운영 반영, 사용 가이드까지 맡아 진행합니다. 개발자 손을 거치던 반복 업무를 운영팀이 직접 처리하는 기능으로 바꾸는 일을 주로 맡고 있습니다.
+굿즈 주문제작 B2B 커머스에서 운영 인력이 쓰는 관리 기능과 서버, 고객 몰 화면을 개발해 실서비스에 반영했습니다. 기획자가 따로 없는 개발팀이라 쓰는 사람에게 용도를 확인하고 범위와 동작을 정하는 기획부터 서버·화면 개발, 운영 반영, 사용 가이드까지 맡아 진행했습니다. 개발자 손을 거치던 반복 업무를 운영팀이 직접 처리하는 기능으로 바꾸는 일을 주로 맡았습니다.
 
 - **제품별 참고 메모** — 품목별로 지킬 사항을 적어 두면 발주 요청서에 함께 보이는 기능을 요청 접수부터 기획·서버·화면·사용 가이드까지 단독 진행(관리 API **7개**), 운영 화면을 살펴 메모 쓰는 자리를 정하고 1차 반영 뒤 공급사별 메모를 더함, 요청 1주 안에 운영 배포, 후속 요청(공급가 메모 노출)도 같은 주 안에 반영
 - **S3 직접 업로드 전환** — 테크 담당으로 방식을 정하기 전에 브라우저 직접 업로드 실험으로 가정을 확인한 뒤, 첨부 파일을 화면이 S3에 바로 올리고 저장 때는 key만 보내는 방식으로 전환, 업로드 창구 **129개**를 조사해 바꿀 **71개**와 범위 밖을 나눔, 화면만 되돌려도 저장되는 되돌림 설계, 2026.10 운영 배포, 운영 뒤 일부 기관망에서 업로드가 끊기던 문제는 몰 업로드 주소를 사이트 주소로 바꿔 주게 고쳐 2026.11 반영
